@@ -3,107 +3,44 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anurag | Thumbnail Designer</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<title>For Shweta ❤️</title>
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Poppins',sans-serif;
-}
-body{
-    background:#0f0f0f;
-    color:white;
-}
-header{
-    text-align:center;
-    padding:100px 20px;
-}
-header h1{
-    font-size:48px;
-    color:#ffcc00;
-}
-header p{
-    font-size:20px;
-    margin:20px 0;
-}
-.btn{
-    display:inline-block;
-    padding:12px 25px;
-    background:#ff0000;
-    color:white;
-    text-decoration:none;
-    border-radius:30px;
-    margin-top:15px;
-}
-section{
-    padding:60px 10%;
-}
-h2{
-    text-align:center;
-    margin-bottom:40px;
-    color:#ffcc00;
-}
-.gallery{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-}
-.gallery img{
-    width:100%;
-    border-radius:10px;
-    transition:0.3s;
-}
-.gallery img:hover{
-    transform:scale(1.05);
-}
-.contact{
-    text-align:center;
-}
-footer{
-    text-align:center;
-    padding:20px;
-    background:#1a1a1a;
-    margin-top:40px;
-}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#fff;background:radial-gradient(circle at top,#69264f,#210d27 65%,#120817);overflow-x:hidden;text-align:center}
+.wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 16px;position:relative}
+.card{width:min(680px,100%);padding:34px 24px;border:1px solid #ffffff35;border-radius:28px;background:#ffffff12;backdrop-filter:blur(8px);box-shadow:0 20px 70px #0006;position:relative;z-index:2}
+.rose{font-size:42px;animation:pulse 1.8s infinite}.name{font-size:clamp(42px,10vw,70px);margin:8px 0;color:#ffd6e8;text-shadow:0 0 24px #ff77b7}
+h1{font-size:clamp(27px,6vw,42px);margin:12px 0} p{font-size:18px;line-height:1.7;color:#ffeaf3}
+button{border:0;border-radius:30px;padding:14px 24px;margin:9px;background:#ff6fae;color:#fff;font-size:17px;font-weight:bold;cursor:pointer;box-shadow:0 7px 20px #ff4e9b55}
+button:hover{transform:translateY(-2px)} .secondary{background:#ffffff20;border:1px solid #ffffff60}
+#reply{display:none;margin-top:20px;padding:18px;border-radius:18px;background:#ffffff16;color:#fff;font-size:21px;line-height:1.6}
+.small{font-size:14px;color:#ffd9e9;margin-top:24px}
+.heart{position:fixed;bottom:-40px;font-size:22px;opacity:.8;animation:float 9s linear infinite;z-index:1;pointer-events:none}
+@keyframes float{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+@keyframes pulse{50%{transform:scale(1.16)}}
 </style>
 </head>
 <body>
-
-<header>
-    <h1>Anurag Jha</h1>
-    <p>I Create High CTR YouTube Thumbnails 🚀</p>
-    <a href="#portfolio" class="btn">View My Work</a>
-</header>
-
-<section id="about">
-    <h2>About Me</h2>
-    <p style="text-align:center; max-width:600px; margin:auto;">
-        Hi, I'm Anurag, a professional YouTube Thumbnail Designer.
-        I create eye-catching thumbnails that increase views and engagement.
-    </p>
-</section>
-
-<section id="portfolio">
-    <h2>My Work</h2>
-    <div class="gallery">
-        <img src="https://via.placeholder.com/400x300" alt="Thumbnail 1">
-        <img src="https://via.placeholder.com/400x300" alt="Thumbnail 2">
-        <img src="https://via.placeholder.com/400x300" alt="Thumbnail 3">
-        <img src="https://via.placeholder.com/400x300" alt="Thumbnail 4">
-    </div>
-</section>
-
-<section class="contact">
-    <h2>Contact Me</h2>
-    <p>Email: yourmail@gmail.com</p>
-    <a href="#" class="btn">WhatsApp Me</a>
-</section>
-
-<footer>
-    © 2026 Anurag Jha | Thumbnail Designer
-</footer>
-
+<div class="wrap">
+ <main class="card">
+  <div class="rose">🌹❤️🌹</div>
+  <div style="font-size:17px;letter-spacing:4px">A LITTLE NOTE FOR</div>
+  <div class="name">Shweta</div>
+  <h1>I'm Really Sorry 🥺</h1>
+  <p>I don't know if these words can make everything okay, but I truly want you to know that I'm sorry. I never wanted to hurt you.</p>
+  <p>You are special to me, and I don't want my mistake to make you doubt that. I may not always say things perfectly, but my feelings for you are real.</p>
+  <h1 style="color:#ffc2df">I LOVE YOU ❤️</h1>
+  <p>I'm sorry — today, tomorrow, and whenever my actions make you feel otherwise. I want to listen, understand, and do better.</p>
+  <button onclick="forgive()">Can you forgive me? 💗</button>
+  <button class="secondary" onclick="moreLove()">Tap for one more message 💌</button>
+  <div id="reply"></div>
+  <div class="small">No pressure to reply right away. Take your time. ❤️</div>
+ </main>
+</div>
+<script>
+function forgive(){const r=document.getElementById('reply');r.style.display='block';r.innerHTML='Thank you for reading this, Shweta. ❤️<br><b>I love you so much. I will try to show it through my actions, not just words. 🫶</b>'}
+function moreLove(){const r=document.getElementById('reply');r.style.display='block';r.innerHTML='SORRY, SORRY, SORRY 🥺❤️<br>1000 times sorry… and 1000 times I LOVE YOU! 💞🌹'}
+const icons=['❤️','💗','💕','💖','🌸'];
+setInterval(()=>{let h=document.createElement('div');h.className='heart';h.textContent=icons[Math.floor(Math.random()*icons.length)];h.style.left=Math.random()*100+'vw';h.style.animationDuration=(6+Math.random()*6)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),12000)},550);
+</script>
 </body>
-          </html>
+</html>
